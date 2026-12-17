@@ -1,250 +1,265 @@
-<!DOCTYPE html><html lang="en"><head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vallabh Khasnivas · Data Engineer</title>
+  <meta name="description" content="Vallabh Khasnivas, data engineer. I build reliable pipelines that move raw data to analytics-ready tables.">
+  <meta name="theme-color" content="#05080b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305080b'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='28' fill='%2300e5ff'%3EVK%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <canvas id="flow" aria-hidden="true"></canvas>
+  <div class="glow" id="glow" aria-hidden="true"></div>
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Vallabh</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.0/animate.min.css">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
-    <script src="https://unpkg.com/magic-grid/dist/magic-grid.min.js"></script>
-    <link rel="stylesheet" href="index.css">
-  <link rel="icon" href="https://avatars0.githubusercontent.com/u/25124502?v=4" type="image/png"></head>
+  <header class="nav" id="nav">
+    <a href="#top" class="logo"><span class="logo-mark">VK</span><span class="logo-text">vallabh<span class="dim">.data</span></span></a>
+    <nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <ul id="navLinks">
+        <li><a href="#about" data-spy="about"><span class="idx">01</span>About</a></li>
+        <li><a href="#pipeline" data-spy="pipeline"><span class="idx">02</span>How I work</a></li>
+        <li><a href="#stack" data-spy="stack"><span class="idx">03</span>Stack</a></li>
+        <li><a href="#projects" data-spy="projects"><span class="idx">04</span>Projects</a></li>
+        <li><a href="#journey" data-spy="journey"><span class="idx">05</span>Journey</a></li>
+        <li><a href="#contact" class="btn-ghost" data-spy="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-
-  <body>
-    <div id="loading">
-      <div id="spinner"></div>
-    </div>
-    <div id="profile">
-      <div id="profile_img" style="background: url(https://avatars0.githubusercontent.com/u/25124502?v=4) center;"></div>
-      <div id="username"><span style="display:block;">Vallabh Khasnivas</span><a href="https://github.com/Vallabh0007"></a></div>
-      <div id="userbio" style="display: block;">Going beyond limits</div>
-      <div id="about">
-                
-                <span style="display:block;"><i class="fas fa-map-marker-alt"></i> &nbsp;&nbsp; India</span>
-                <span style="display:block;"><i class="fas fa-user-tie"></i> &nbsp;&nbsp; Available for hire</span>
-                <div class="socials">
-                
-                <span style="display:block;"><a href="https://www.linkedin.com/in/vallabha-khasnivas-471483195/" target="_blank" class="socials"><i class="fab fa-linkedin-in"></i></a></span>
-                  
-                 <script src="https://code.iconify.design/2/2.0.3/iconify.min.js"></script>
-                 <span style="display:block;"><a href="https://codeforces.com/profile/vallabh0007" target="_blank" class="iconify"><span class="iconify" data-icon = "simple-icons:codeforces"></i></a></span>
- 
- 
-                <script src="https://code.iconify.design/2/2.0.3/iconify.min.js"></script>
-                <span style="display:block;"><a href="https://www.codechef.com/users/vallabh007" target="_blank" class="iconify"><span class="iconify" data-icon = "simple-icons:codechef"></i></a></span>
-
-                <script src="https://code.iconify.design/2/2.0.3/iconify.min.js"></script>
-                <span style="display:block;"><a href="https://github.com/Vallabh0007" target="_blank" class="iconify"><span class="iconify" data-icon = "akar-icons:github-fill"></i></a></span>
-
-
-              </div>
-              
-                </div>
-    </div>
-    <div id="display">
-      <div id="Data Science">
-        <h1>Work.</h1>
-        <div class="projects" id="work_section">
-                <a href="https://dbit.opensourcetutorials.in/" target="_blank">
-                <section>
-                     <div class="section_title">DBIT website(live project)</div>
-                    <div class="about_section">
-                      <span style="display:block;">New website developed for our college which is ready to takeover the previous one</span>
-                      </div>
-                      <div class="bottom_section">
-                    <span style="display:none;"><i class="fas fa-code"></i>&nbsp; null</span>
-                    </div>
-                            </section>
-                         <a href="http://newpoll.herokuapp.com/" target="_blank">
-                        <section>
-                            <div class="section_title">Polling Application</div>
-                            <div class="about_section">
-                            <span style="display:block;">Live polling application developed using django hosted on heroku server and has 100+ users. </span>
-                            </div>
-                            <div class="bottom_section">
-                                <span style="display:none;"><i class="fas fa-code"></i>&nbsp; null</span>
-                                
-                            </div>
-                        </section>
-
-                        <a href="https://github.com/Vallabh0007/Hand_Volume_Control" target="_blank">
-                          <section>
-                              <div class="section_title">Volume Control</div>
-                              <div class="about_section">
-                              <span style="display:block;">A system built using Open CV library where one can control the volume of device using hand gestures</span>
-                              </div>
-                              <div class="bottom_section">
-                                  <span style="display:none;"><i class="fas fa-code"></i>&nbsp; null</span>
-                                  
-                              </div>
-                          </section>
-
-                        <a href="task1/tourindia-master/index.html" target="_blank">
-                          <section>
-                              <div class="section_title">Tourism website</div>
-                              <div class="about_section">
-                              <span style="display:block;">Tourism website created as a task during internship at Web Student</span>
-                              </div>
-                              <div class="bottom_section">
-                                  <span style="display:none;"><i class="fas fa-code"></i>&nbsp; null</span>
-                                  
-                              </div>
-                          </section>
-                          <a href="love/book.html" target="_blank">
-                            <section>
-                                <div class="section_title">new</div>
-                                <div class="about_section">
-                                <span style="display:block;">New</span>
-                                </div>
-                                <div class="bottom_section">
-                                    <span style="display:none;"><i class="fas fa-code"></i>&nbsp; null</span>
-                                    
-                                </div>
-                            </section>
-                        
-
-                        <a href="https://github.com/Vallabh0007/Data-Science" target="_blank">
-                        <section>
-                            <div class="section_title">Credit card fraud detection </div>
-                            <div class="about_section">
-                            <span style="display:block;">💳 Prevents fraudulent transactions with accuracy level  '99%'  which is the highest obtained till now</span>
-                            </div>
-                            <!-- <div class="bottom_section">
-                                <span style="display:none;"><i class="fas fa-code"></i>&nbsp; null</span>
-                                <span><i class="fas fa-star"></i>&nbsp; </span>
-                                <span><i class="fas fa-code-branch"></i>&nbsp; </span>
-                            </div> -->
-                        </section> 
-                        </a>
-                       
-                        <a href="https://github.com/Vallabh0007/Data-Science/blob/master/project_1/fraud_detection.ipynb" target="_blank">
-                          <section>
-                              <div class="section_title">Investment strategy </div>
-                              <div class="about_section">
-                              <span style="display:block;">💰 Investment strategy which shows how compounding works using python</span>
-                              </div>
-                              <div class="bottom_section">
-                                  <span style="display:none;"><i class="fas fa-code"></i>&nbsp; null</span>
-                              </div>
-                          </section> 
-                          </a>
-                        
-
-                            <a href="Bird-JavaScript-master/bird.html" target="_blank">
-                              <section>
-                                  <div class="section_title">Bird-Game</div>
-                                  <div class="about_section">
-                                  <span style="display:block;">🐤 Play a bird game developed using javascript .</span>
-                                  </div>
-                                 
-                              </section>
-                              
-                              </a>
-                              
-                                
-                        </div>
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span class="pulse"></span>Open to data engineering roles · India</p>
+        <h1 class="reveal">Vallabh Khasnivas<br><span class="grad">Data Engineer.</span></h1>
+        <p class="lede reveal">I build reliable data pipelines that turn raw, messy sources into clean, trusted tables that analysts, dashboards and models can depend on.</p>
+        <div class="cta reveal">
+          <a href="#projects" class="btn">View projects <span aria-hidden="true">→</span></a>
+          <a href="#contact" class="btn-ghost">Get in touch</a>
+        </div>
       </div>
-      <div id="forks" style="display: block;">
-        <h1>Folks</h1>
-        <div class="projects" id="forks_section">
-                        <a href="https://github.com/Vallabh0007/vallabh/tree/master/Hackathons" target="_blank">
-                        <section>
-                            <div class="section_title">KJ Somaiya Hackathon</div>
-                            <div class="about_section">
-                            <span style="display:block;"> An online journal and billing system for local vendors and small scale service providers
-                            </span>
-                            </div>
-                            <div class="bottom_section">
-                                <span style="display:none;"><i class="fas fa-code"></i>&nbsp; null</span>
-                                <span><i class="fas fa-star"></i>&nbsp; 1</span>
-                                <span><i class="fas fa-code-branch"></i>&nbsp; 2</span>
-                            </div>
-                        </section>
-                        </a>
-                        <a href="https://github.com/Vallabh0007/vallabh/tree/master/Hackathons" target="_blank">
-                          <section>
-                              <div class="section_title">Non-Technical Hackathons</div>
-                              <div class="about_section">
-                              <span style="display:block;"> Innovative ideas and solutions put together by our TEAM</span>
-                              </div>
-                              <!-- <div class="bottom_section">
-                                  <span style="display:none;"><i class="fas fa-code"></i>&nbsp; null</span>
-                                  <span><i class="fas fa-star"></i>&nbsp; 01</span>
-                                  <span><i class="fas fa-code-branch"></i>&nbsp; null</span>
-                              </div> -->
-                          </section>
-                          </a>
-                        </div>
+
+      <div class="terminal reveal" aria-label="Terminal showing a pipeline run">
+        <div class="term-bar"><i></i><i></i><i></i><span>~/pipelines — run.sh</span></div>
+        <pre class="term-body" id="term"></pre>
       </div>
-      <div id="footer">
-        <a href="https://github.com/imfunniee" target="_blank">Raise above Infinity</a>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="section-head reveal">
+        <span class="kicker">01 / about</span>
+        <h2>Data is only useful when people can trust it.</h2>
       </div>
-    </div>
-    
-    <script type="text/javascript">
-      setTimeout(function() {
-        document.getElementById("loading").classList.add("animated");
-        document.getElementById("loading").classList.add("fadeOut");
-        setTimeout(function() {
-          document.getElementById("loading").classList.remove("animated");
-          document.getElementById("loading").classList.remove("fadeOut");
-          document.getElementById("loading").style.display = "none";
-        }, 800);
-      }, 1500);
-      $.getJSON("blog.json", function(blog) {
-        blog = blog || [];
-        if (blog.length == 0) {
-          return (document.getElementById("blog_section").style.display =
-            "none");
-        }
-        for (var i = 0; i < blog.length; i++) {
-          $("#blogs").append(`
-            <a href="./blog/${blog[i].url_title}/" target="_blank">
-                <section>
-                    <img src="./blog/${blog[i].url_title}/${blog[i].top_image}">
-                    <div class="blog_container">
-                        <div class="section_title">${blog[i].title}</div>
-                        <div class="about_section">
-                            ${blog[i].sub_title}
-                        </div>
-                    </div>
-                </section>
-            </a>
-            `);
-        }
-      }).fail(function() {
-        return (document.getElementById("blog_section").style.display = "none");
-      });
-    </script>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm a data engineer who enjoys the plumbing behind every good insight: getting data in from many sources, shaping it with clear, tested transformations, and serving it in a form that is fast to query and easy to understand.</p>
+          <p>My path started in software and data science, building web apps, a live polling platform and machine learning experiments in Python. Along the way I found that the part I liked most was the data itself: how it moves, where it breaks, and how to make it dependable. That is the work I focus on now.</p>
+          <p>I care about pipelines that are observable, idempotent and boring in the best way, so the people downstream never have to think about them.</p>
+        </div>
+        <ul class="principles reveal">
+          <li><span class="p-ico">⟲</span><div><b>Reliable by design</b><small>Idempotent jobs, retries and clear failure alerts.</small></div></li>
+          <li><span class="p-ico">✓</span><div><b>Quality as code</b><small>Schema checks and data tests run with every load.</small></div></li>
+          <li><span class="p-ico">⚡</span><div><b>Built to scale</b><small>Partitioned storage and incremental processing.</small></div></li>
+          <li><span class="p-ico">◎</span><div><b>Made for people</b><small>Documented models that analysts can actually use.</small></div></li>
+        </ul>
+      </div>
+    </section>
 
-    <script>
-      const magicProjectsGrid = new MagicGrid({
-        container: "#work_section",
-        animate: false,
-        gutter: 30, // default gutter size
-        static: true,
-        useMin: false,
-        maxColumns: 2,
-        useTransform: true
-      });
+    <!-- PIPELINE -->
+    <section id="pipeline" class="section">
+      <div class="section-head reveal">
+        <span class="kicker">02 / how I work</span>
+        <h2>From source to insight, one stage at a time.</h2>
+        <p class="sub">Click a stage to see what happens there.</p>
+      </div>
+      <div class="pipe reveal" role="tablist" aria-label="Pipeline stages">
+        <button class="stage active" role="tab" aria-selected="true" data-stage="0"><span class="s-num">01</span><span class="s-name">Ingest</span></button>
+        <span class="pipe-link" aria-hidden="true"><i></i></span>
+        <button class="stage" role="tab" aria-selected="false" data-stage="1"><span class="s-num">02</span><span class="s-name">Transform</span></button>
+        <span class="pipe-link" aria-hidden="true"><i></i></span>
+        <button class="stage" role="tab" aria-selected="false" data-stage="2"><span class="s-num">03</span><span class="s-name">Store</span></button>
+        <span class="pipe-link" aria-hidden="true"><i></i></span>
+        <button class="stage" role="tab" aria-selected="false" data-stage="3"><span class="s-num">04</span><span class="s-name">Orchestrate</span></button>
+        <span class="pipe-link" aria-hidden="true"><i></i></span>
+        <button class="stage" role="tab" aria-selected="false" data-stage="4"><span class="s-num">05</span><span class="s-name">Serve</span></button>
+      </div>
+      <div class="stage-detail reveal" id="stageDetail" role="tabpanel" aria-live="polite"></div>
+    </section>
 
-      const magicForksGrid = new MagicGrid({
-        container: "#forks_section",
-        animate: false,
-        gutter: 30, // default gutter size
-        static: true,
-        useMin: false,
-        maxColumns: 2,
-        useTransform: true
-      });
+    <!-- STACK -->
+    <section id="stack" class="section">
+      <div class="section-head reveal">
+        <span class="kicker">03 / stack</span>
+        <h2>Tools I reach for.</h2>
+      </div>
+      <div class="stack-grid">
+        <div class="stack-card reveal" data-tilt>
+          <h3><span class="dot"></span>Languages</h3>
+          <ul class="chips"><li>Python</li><li>SQL</li><li>Bash</li><li>JavaScript</li></ul>
+        </div>
+        <div class="stack-card reveal" data-tilt>
+          <h3><span class="dot"></span>Processing</h3>
+          <ul class="chips"><li>Apache Spark</li><li>Pandas</li><li>dbt</li><li>Kafka</li></ul>
+        </div>
+        <div class="stack-card reveal" data-tilt>
+          <h3><span class="dot"></span>Orchestration</h3>
+          <ul class="chips"><li>Apache Airflow</li><li>Docker</li><li>Git</li><li>CI/CD</li></ul>
+        </div>
+        <div class="stack-card reveal" data-tilt>
+          <h3><span class="dot"></span>Storage &amp; Warehouses</h3>
+          <ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>Data lakes</li><li>Parquet</li></ul>
+        </div>
+        <div class="stack-card reveal" data-tilt>
+          <h3><span class="dot"></span>Cloud</h3>
+          <ul class="chips"><li>AWS</li><li>GCP</li><li>Object storage</li></ul>
+        </div>
+        <div class="stack-card reveal" data-tilt>
+          <h3><span class="dot"></span>Analytics &amp; ML</h3>
+          <ul class="chips"><li>scikit-learn</li><li>Jupyter</li><li>OpenCV</li><li>Dashboards</li></ul>
+        </div>
+      </div>
+    </section>
 
-      $("document").ready(() => {
-        magicProjectsGrid.listen();
-        magicForksGrid.listen();
-      });
-    </script>
-  
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head reveal">
+        <span class="kicker">04 / projects</span>
+        <h2>Selected work.</h2>
+        <p class="sub">New data engineering projects are being added here soon.</p>
+      </div>
+      <div class="filters reveal" role="group" aria-label="Filter projects">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="batch">Batch</button>
+        <button class="filter" data-filter="streaming">Streaming</button>
+        <button class="filter" data-filter="warehouse">Warehouse</button>
+        <button class="filter" data-filter="quality">Data quality</button>
+      </div>
+      <div class="project-grid" id="projectGrid">
+        <!-- Placeholder projects: replace title, text, tags and link when real projects are ready -->
+        <article class="project placeholder reveal" data-tags="batch warehouse">
+          <div class="p-top"><span class="p-tag">Batch ETL</span><span class="p-status">Coming soon</span></div>
+          <h3>Project one</h3>
+          <p>An end-to-end batch pipeline: ingest from a public source, transform with tested SQL models and load into a warehouse.</p>
+          <ul class="p-tech"><li>Python</li><li>Airflow</li><li>SQL</li></ul>
+          <span class="p-link">Details coming soon</span>
+        </article>
+        <article class="project placeholder reveal" data-tags="streaming">
+          <div class="p-top"><span class="p-tag">Streaming</span><span class="p-status">Coming soon</span></div>
+          <h3>Project two</h3>
+          <p>A real-time pipeline that processes events as they arrive and keeps a live view up to date.</p>
+          <ul class="p-tech"><li>Kafka</li><li>Spark</li></ul>
+          <span class="p-link">Details coming soon</span>
+        </article>
+        <article class="project placeholder reveal" data-tags="warehouse">
+          <div class="p-top"><span class="p-tag">Data modeling</span><span class="p-status">Coming soon</span></div>
+          <h3>Project three</h3>
+          <p>A dimensional model with staging, intermediate and mart layers, documented and ready for BI tools.</p>
+          <ul class="p-tech"><li>dbt</li><li>PostgreSQL</li></ul>
+          <span class="p-link">Details coming soon</span>
+        </article>
+        <article class="project placeholder reveal" data-tags="quality batch">
+          <div class="p-top"><span class="p-tag">Data quality</span><span class="p-status">Coming soon</span></div>
+          <h3>Project four</h3>
+          <p>Automated checks for freshness, volume and schema drift, with alerts when something looks off.</p>
+          <ul class="p-tech"><li>Python</li><li>SQL</li></ul>
+          <span class="p-link">Details coming soon</span>
+        </article>
+      </div>
+      <p class="empty" id="emptyState" hidden>No projects in this category yet.</p>
+    </section>
 
-</body></html>
+    <!-- JOURNEY -->
+    <section id="journey" class="section">
+      <div class="section-head reveal">
+        <span class="kicker">05 / journey</span>
+        <h2>How I got here.</h2>
+      </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="t-node"></span>
+          <div class="t-card">
+            <span class="t-when">Now</span>
+            <h3>Focused on data engineering</h3>
+            <p>Building pipelines, data models and quality checks, and sharing the work as projects on this site.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="t-node"></span>
+          <div class="t-card">
+            <span class="t-when">Data science</span>
+            <h3>Machine learning in Python</h3>
+            <p>Built a credit card fraud detection model and an investment compounding analysis, which meant a lot of time cleaning and shaping data.</p>
+            <a class="t-link" href="https://github.com/Vallabh0007/Data-Science" target="_blank" rel="noopener">View on GitHub ↗</a>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="t-node"></span>
+          <div class="t-card">
+            <span class="t-when">Software</span>
+            <h3>Web apps and live products</h3>
+            <p>Developed a new website for DBIT, a Django polling app hosted on Heroku with 100+ users, and a hand gesture volume controller with OpenCV.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="t-node"></span>
+          <div class="t-card">
+            <span class="t-when">Internship</span>
+            <h3>Web Student</h3>
+            <p>Built a tourism website as part of an internship task.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="t-node"></span>
+          <div class="t-card">
+            <span class="t-when">Hackathons</span>
+            <h3>KJ Somaiya Hackathon and more</h3>
+            <p>Built an online journal and billing system for local vendors and small service providers, with a team.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="contact-card reveal">
+        <span class="kicker">06 / contact</span>
+        <h2>Let's build something <span class="grad">data-driven.</span></h2>
+        <p>I'm open to data engineering roles and collaborations. The best way to reach me is LinkedIn.</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/vallabha-khasnivas-471483195/" target="_blank" rel="noopener" class="social">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4z"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://github.com/Vallabh0007" target="_blank" rel="noopener" class="social">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+            GitHub
+          </a>
+          <a href="https://codeforces.com/profile/vallabh0007" target="_blank" rel="noopener" class="social">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 7.5A1.5 1.5 0 0 1 6 9v10.5A1.5 1.5 0 0 1 4.5 21h-3A1.5 1.5 0 0 1 0 19.5V9a1.5 1.5 0 0 1 1.5-1.5zm9-4.5A1.5 1.5 0 0 1 15 4.5v15a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 9 19.5v-15A1.5 1.5 0 0 1 10.5 3zm9 7.5A1.5 1.5 0 0 1 24 12v7.5a1.5 1.5 0 0 1-1.5 1.5h-3a1.5 1.5 0 0 1-1.5-1.5V12a1.5 1.5 0 0 1 1.5-1.5z"/></svg>
+            Codeforces
+          </a>
+          <a href="https://www.codechef.com/users/vallabh007" target="_blank" rel="noopener" class="social">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a5 5 0 0 0-4.9 4A4 4 0 0 0 6 14v6a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-6a4 4 0 0 0-1.1-8A5 5 0 0 0 12 2zm-3 13h6v2H9z"/></svg>
+            CodeChef
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Vallabh Khasnivas</span>
+    <span class="mono dim">built with plain HTML, CSS &amp; JS · <span id="clock">--:--:--</span> IST</span>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
