@@ -364,3 +364,4 @@ h3 { font-size: 20px; font-weight: 600; }
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; }
 }
+.p-org { font-family: var(--mono); font-size: 13px; color: var(--muted); margin-top: -4px; }

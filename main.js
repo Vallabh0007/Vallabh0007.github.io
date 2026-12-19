@@ -108,7 +108,7 @@
     ["", ""],
     ['<span class="ok">✓</span> ', "pipeline succeeded · <span class=\"c\">2.4M</span> rows · 0 failed checks"],
     ['<span class="c">$</span> ', "whoami"],
-    ["", "vallabh — <span class=\"c\">data engineer</span>"]
+    ["", "vallabha — <span class=\"c\">data engineer</span>"]
   ];
   function stripTags(s) { var d = document.createElement("div"); d.innerHTML = s; return d.textContent; }
 
